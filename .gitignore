@@ -1,0 +1,14 @@
+# Node
+node_modules
+.env
+.DS_Store
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# React build
+client/build
+
+# Logs
+logs
+*.log
